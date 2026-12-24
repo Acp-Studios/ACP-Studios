@@ -97,14 +97,14 @@ ACP-StudioTeam :
     <td align="center" width="50%">
       <img src="https://img.icons8.com/?size=100&id=oAWf42AQr7KD&format=png&color=ffffff" width="90" alt="Reza Shahid" /><br><br>
       <b>Reza Shahid</b><br>
-      <sub>turkey</sub><br>
+      <sub>TURKEY</sub><br>
       <sub>Figma Designer & CFO</sub><br><br>
       <a href="https://www.instagram.com/_reza_shahid_/">Instagram</a>
     </td>
     <td align="center" width="50%">
       <img src="https://img.icons8.com/?size=100&id=oAWf42AQr7KD&format=png&color=ffffff" width="90" alt="Zeyad Adel" /><br><br>
       <b>Zeyad Adel</b><br>
-      <sub>Egypt</sub><br>
+      <sub>EGYPT</sub><br>
       <sub>Developer & CEO</sub><br><br>
       <a href="https://github.com/ACP-Studio">GitHub</a>
       <a href="https://www.instagram.com/zeyad_adel_omar/">Instagram</a>
