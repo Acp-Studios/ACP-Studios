@@ -85,29 +85,3 @@
 <p align="center">
   <h3 align="center"><b>"Building great software takes time... ☕⚙️"</b></h3>
 </p>
-
----
-
-## 👥 The Team
-
-ACP-StudioTeam : 
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://img.icons8.com/?size=100&id=oAWf42AQr7KD&format=png&color=ffffff" width="90" alt="Reza Shahid" /><br><br>
-      <b>Reza Shahid</b><br>
-      <sub>TURKEY</sub><br>
-      <sub>Figma Designer & CFO</sub><br><br>
-      <a href="https://www.instagram.com/_reza_shahid_/">Instagram</a>
-    </td>
-    <td align="center" width="50%">
-      <img src="https://img.icons8.com/?size=100&id=oAWf42AQr7KD&format=png&color=ffffff" width="90" alt="Zeyad Adel" /><br><br>
-      <b>Zeyad Adel</b><br>
-      <sub>EGYPT</sub><br>
-      <sub>Developer & CEO</sub><br><br>
-      <a href="https://github.com/Zeyad-Adel-Omar">GitHub</a>
-      <a href="https://www.instagram.com/zeyad_adel_omar/">Instagram</a>
-    </td>
-  </tr>
-</table>
