@@ -76,7 +76,7 @@
 ## 🌐 Contact With Us
 <p align="center">
   <a href="https://www.youtube.com/@ACP-Studios"><img src="https://cdn.jsdelivr.net/gh/gilbarbara/logos@main/logos/youtube-icon.svg" alt="YouTube" height="45" width="45" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/ACP-Studio/ACP-Studio"><img src="https://cdn.simpleicons.org/github/9E95B7" alt="GitHub" height="40" width="40" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Acp-Studios"><img src="https://cdn.simpleicons.org/github/9E95B7" alt="GitHub" height="40" width="40" /></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/acp_studio_/"><img src="https://cdn.simpleicons.org/instagram/FF0069" alt="Instagram" height="35" width="35" /></a>&nbsp;&nbsp;
 </p>
 
@@ -106,7 +106,7 @@ ACP-StudioTeam :
       <b>Zeyad Adel</b><br>
       <sub>EGYPT</sub><br>
       <sub>Developer & CEO</sub><br><br>
-      <a href="https://github.com/ACP-Studio">GitHub</a>
+      <a href="https://github.com/Zeyad-Adel-Omar">GitHub</a>
       <a href="https://www.instagram.com/zeyad_adel_omar/">Instagram</a>
     </td>
   </tr>
